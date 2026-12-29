@@ -92,7 +92,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowAltEsc = enabled;
 			//}
-				settings.Keyboard.AllowAltEsc = enabled;
+				settings.Keyboard.AllowAltEsc = true;
 			}
 
 		private void MapEnableAltF4(AppSettings settings, object value)
@@ -101,7 +101,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowAltF4 = enabled;
 			//}
-				settings.Keyboard.AllowAltF4 = enabled;
+				settings.Keyboard.AllowAltF4 = true;
 			}
 
 		private void MapEnableAltTab(AppSettings settings, object value)
@@ -110,7 +110,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowAltTab = enabled;
 			//}
-				settings.Keyboard.AllowAltTab = enabled;
+				settings.Keyboard.AllowAltTab = true;
 			}
 
 		private void MapEnableCtrlEsc(AppSettings settings, object value)
@@ -119,7 +119,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowCtrlEsc = enabled;
 			//}
-				settings.Keyboard.AllowCtrlEsc = enabled;
+				settings.Keyboard.AllowCtrlEsc = true;
 			}
 
 		private void MapEnableEsc(AppSettings settings, object value)
@@ -128,7 +128,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowEsc = enabled;
 			//}
-				settings.Keyboard.AllowEsc = enabled;
+				settings.Keyboard.AllowEsc = true;
 			}
 
 		private void MapEnableF1(AppSettings settings, object value)
@@ -137,7 +137,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF1 = enabled;
 			//}
-				settings.Keyboard.AllowF1 = enabled;
+				settings.Keyboard.AllowF1 = true;
 			}
 
 		private void MapEnableF2(AppSettings settings, object value)
@@ -146,7 +146,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF2 = enabled;
 			//}
-				settings.Keyboard.AllowF2 = enabled;
+				settings.Keyboard.AllowF2 = true;
 			}
 
 		private void MapEnableF3(AppSettings settings, object value)
@@ -155,7 +155,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF3 = enabled;
 			//}
-				settings.Keyboard.AllowF3 = enabled;
+				settings.Keyboard.AllowF3 = true;
 			}
 
 		private void MapEnableF4(AppSettings settings, object value)
@@ -164,7 +164,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF4 = enabled;
 			//}
-				settings.Keyboard.AllowF4 = enabled;
+				settings.Keyboard.AllowF4 = true;
 			}
 
 		private void MapEnableF5(AppSettings settings, object value)
@@ -173,7 +173,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF5 = enabled;
 			//}
-				settings.Keyboard.AllowF5 = enabled;
+				settings.Keyboard.AllowF5 = true;
 			}
 
 		private void MapEnableF6(AppSettings settings, object value)
@@ -182,7 +182,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF6 = enabled;
 			//}
-				settings.Keyboard.AllowF6 = enabled;
+				settings.Keyboard.AllowF6 = true;
 			}
 
 		private void MapEnableF7(AppSettings settings, object value)
@@ -191,7 +191,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF7 = enabled;
 			//}
-				settings.Keyboard.AllowF7 = enabled;
+				settings.Keyboard.AllowF7 = true;
 			}
 
 		private void MapEnableF8(AppSettings settings, object value)
@@ -200,7 +200,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF8 = enabled;
 			//}
-				settings.Keyboard.AllowF8 = enabled;
+				settings.Keyboard.AllowF8 = true;
 			}
 
 		private void MapEnableF9(AppSettings settings, object value)
@@ -209,7 +209,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF9 = enabled;
 			//}
-				settings.Keyboard.AllowF9 = enabled;
+				settings.Keyboard.AllowF9 = true;
 			}
 
 		private void MapEnableF10(AppSettings settings, object value)
@@ -218,7 +218,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF10 = enabled;
 			//}
-				settings.Keyboard.AllowF10 = enabled;
+				settings.Keyboard.AllowF10 = true;
 			}
 
 		private void MapEnableF11(AppSettings settings, object value)
@@ -227,7 +227,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF11 = enabled;
 			//}
-				settings.Keyboard.AllowF11 = enabled;
+				settings.Keyboard.AllowF11 = true;
 			}
 
 		private void MapEnableF12(AppSettings settings, object value)
@@ -236,7 +236,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowF12 = enabled;
 			//}
-				settings.Keyboard.AllowF12 = enabled;
+				settings.Keyboard.AllowF12 = true;
 			}
 
 		private void MapEnableInjected(AppSettings settings, object value)
@@ -245,7 +245,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowInjected = enabled;
 			//}
-			settings.Keyboard.AllowInjected = enabled;
+			settings.Keyboard.AllowInjected = true;
 		}
 
 		private void MapEnablePrintScreen(AppSettings settings, object value)
@@ -254,7 +254,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowPrintScreen = enabled;
 			//}
-				settings.Keyboard.AllowPrintScreen = enabled;
+				settings.Keyboard.AllowPrintScreen = true;
 			}
 
 		private void MapEnableSystemKey(AppSettings settings, object value)
@@ -263,7 +263,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Keyboard.AllowSystemKey = enabled;
 			//}
-				settings.Keyboard.AllowSystemKey = enabled;
+				settings.Keyboard.AllowSystemKey = true;
 			}
 
 		private void MapEnableMiddleMouseButton(AppSettings settings, object value)
@@ -272,7 +272,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Mouse.AllowMiddleButton = enabled;
 			//}
-				settings.Mouse.AllowMiddleButton = enabled;
+				settings.Mouse.AllowMiddleButton = true;
 			}
 
 		private void MapEnableRightMouseButton(AppSettings settings, object value)
@@ -281,7 +281,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 			//{
 			//	settings.Mouse.AllowRightButton = enabled;
 			//}
-				settings.Mouse.AllowRightButton = enabled;
+				settings.Mouse.AllowRightButton = true;
 			}
 		}
 	}

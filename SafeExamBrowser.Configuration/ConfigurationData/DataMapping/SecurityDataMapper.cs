@@ -134,33 +134,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 
 		private void MapKioskMode(IDictionary<string, object> rawData, AppSettings settings)
 		{
-			var hasCreateNewDesktop = rawData.TryGetValue(Keys.Security.KioskModeCreateNewDesktop, out var createNewDesktop);
-			var hasDisableExplorerShell = rawData.TryGetValue(Keys.Security.KioskModeDisableExplorerShell, out var disableExplorerShell);
-
-			//if (hasDisableExplorerShell && disableExplorerShell as bool? == true)
-			//{
-			//	settings.Security.KioskMode = KioskMode.DisableExplorerShell;
-			//}
-
-			//if (hasCreateNewDesktop && createNewDesktop as bool? == true)
-			//{
-			//	settings.Security.KioskMode = KioskMode.CreateNewDesktop;
-			//}
-
-			//if (hasCreateNewDesktop && hasDisableExplorerShell && createNewDesktop as bool? == false && disableExplorerShell as bool? == false)
-			//{
-			//	settings.Security.KioskMode = KioskMode.None;
-			//}
-			//settings.Security.KioskMode = KioskMode.DisableExplorerShell;
-
-			if (hasCreateNewDesktop && hasDisableExplorerShell && createNewDesktop as bool? == false && disableExplorerShell as bool? == false)
-			{
-				settings.Security.KioskMode = KioskMode.None;
-			}
-			else
-			{
-				settings.Security.KioskMode = KioskMode.DisableExplorerShell;
-		}
+			settings.Security.KioskMode = KioskMode.None;
 		}
 
 		private void MapQuitPasswordHash(AppSettings settings, object value)

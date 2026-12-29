@@ -263,7 +263,7 @@ namespace SafeExamBrowser.Configuration.ConfigurationData
 			settings.Security.AllowWindowCapture = true;
 			settings.Security.ClipboardPolicy = ClipboardPolicy.Allow;
 			settings.Security.DisableSessionChangeLockScreen = false;
-			settings.Security.KioskMode = KioskMode.DisableExplorerShell;
+			settings.Security.KioskMode = KioskMode.None;
 			settings.Security.VerifyCursorConfiguration = false;
 			settings.Security.VerifySessionIntegrity = false;
 			settings.Security.VirtualMachinePolicy = VirtualMachinePolicy.Allow;
