@@ -1,0 +1,47 @@
+{
+  "source": "C:\\Program Files\\SafeExamBrowser\\Application",
+  "patch_release": "v1.10.1",
+  "patcher_sha256": "2470F6CCAEF3B8435BF086AC2789E4DA71F6CF8BAFBA7FC46860013247AF486A",
+  "files": [
+    {
+      "name": "SafeExamBrowser.exe",
+      "original_sha256": "104D285DA7DCED93C7D5C8E44388654A3747D8763E3EE550C2596A0CCFF27727",
+      "patched_sha256": "D4512EB4E1777F504AB081F18A13B455FC1E4F3524F512DB317AF7B8799712F8",
+      "original_bytes": 835128,
+      "patched_bytes": 834032,
+      "patched_version": "3.10.3.960"
+    },
+    {
+      "name": "SafeExamBrowser.Client.exe",
+      "original_sha256": "FC63EA29969C713DE2E9E38D84EAC00BC8D14FACB76AB10A94DB353E532CA00E",
+      "patched_sha256": "895F72F7122D92D8ED5604840B4ED4FFD73C0D4999FC8A3A2C4C9D713B412D6E",
+      "original_bytes": 847416,
+      "patched_bytes": 845296,
+      "patched_version": "1.0.0.0"
+    },
+    {
+      "name": "SafeExamBrowser.Configuration.dll",
+      "original_sha256": "7A1112794B4E0B7F382D423FABA8A6D1FCED98BA0E66351D5DDB0505A4B8059D",
+      "patched_sha256": "69C3C7E2067F640CC433B0599078ACB3FA4CA6B149D7F72549D43965EFDABAFF",
+      "original_bytes": 135736,
+      "patched_bytes": 121840,
+      "patched_version": "1.0.0.0"
+    },
+    {
+      "name": "SafeExamBrowser.Monitoring.dll",
+      "original_sha256": "4E5A844273D5939F4A9259C003F9A2F99772590A64B67FA14113E8481D72FD69",
+      "patched_sha256": "8004DBA0CE5B019341BF51EA4F077486B6C9CAA2E01C612F3E0C015FC8FB4CD6",
+      "original_bytes": 64568,
+      "patched_bytes": 59376,
+      "patched_version": "1.0.0.0"
+    },
+    {
+      "name": "SafeExamBrowser.Browser.dll",
+      "original_sha256": "4B9BE23C101AD711EE5908545740A99D91E45DDCB7D46294DC8A422C84F7B87D",
+      "patched_sha256": "237C81BAED45692F34D124B3F727AF3FE39D0ACD671D0A7E6277937922091532",
+      "original_bytes": 147000,
+      "patched_bytes": 144880,
+      "patched_version": "1.0.0.0"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AssemblyName>SafeExamBrowser.Configuration</AssemblyName>
+    <RootNamespace>SafeExamBrowser.Configuration</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.Net.Http" />
+    <Compile Include="../../../outputs/SEBPatch/SafeExamBrowser.Configuration/**/*.cs"
+             Exclude="../../../outputs/SEBPatch/SafeExamBrowser.Configuration/**/obj/**/*.cs;../../../outputs/SEBPatch/SafeExamBrowser.Configuration/**/bin/**/*.cs" />
+    <Reference Include="SafeExamBrowser.Configuration.Contracts">
+      <HintPath>C:\Program Files\SafeExamBrowser\Application\SafeExamBrowser.Configuration.Contracts.dll</HintPath>
+    </Reference>
+    <Reference Include="SafeExamBrowser.Logging.Contracts">
+      <HintPath>C:\Program Files\SafeExamBrowser\Application\SafeExamBrowser.Logging.Contracts.dll</HintPath>
+    </Reference>
+    <Reference Include="SafeExamBrowser.Settings">
+      <HintPath>C:\Program Files\SafeExamBrowser\Application\SafeExamBrowser.Settings.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

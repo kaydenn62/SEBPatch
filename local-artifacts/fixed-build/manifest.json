@@ -1,0 +1,7 @@
+{
+  "target": "C:\\Program Files\\SafeExamBrowser\\Application\\SafeExamBrowser.Configuration.dll",
+  "previous_sha256": "69C3C7E2067F640CC433B0599078ACB3FA4CA6B149D7F72549D43965EFDABAFF",
+  "fixed_sha256": "42B61B46A83EBB5C4B4FF4849475DAEBAC0053F599AB30C7128C82E921A23749",
+  "source_branch": "fix/seb-config-kiosk",
+  "release": "SEBPatch v1.10.1"
+}
